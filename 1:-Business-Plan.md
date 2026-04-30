@@ -16,7 +16,7 @@ To guide its decisions and growth, ClearConsent Analytics will continuously refl
 
 The objective is to create a transparent analytics system where users clearly understand and control their data, with the key result that no data is collected after opt-out, and at least 95% of users understand the consent process.
 
-The customer base includes diverse mobile users across different ages, income levels, education, and technical skills. Users with lower digital literacy may struggle to understand privacy settings, making the clarity of it all critical. Developers depend on analytics but may receive less data under strict consent rules. Advertisers may see reduced targeting ability. Regulators ensure compliance. [3]. All stakeholders are connected; users provide data, developers and advertisers use it, the company manages it, and the regulators oversee the fairness of it all.
+The customer base includes diverse mobile users across different ages, income levels, education, and technical skills. Users with lower digital literacy may struggle to understand privacy settings, making the clarity of it all critical. Developers depend on analytics but may receive less data under strict consent rules. Advertisers may see reduced targeting ability. Regulators ensure compliance. All stakeholders are connected; users provide data, developers and advertisers use it, the company manages it, and the regulators oversee the fairness of it all.
 
 ## 2: METRICS WITH EXPERIMENTATION (OKR 1)
 
@@ -32,7 +32,7 @@ To measure the success of the OKR for ClearConsent Analytics, several metrics wi
 
 ## Experiments
 
-To measure the consent compliance rate, the system will stimulate 10,000 user sessions where consent is turned on and off; each data collection attempt will be logged and compared to the user's consent state. Any data collected after opt-out will count as a failure with a target of 100% compliance [1].
+To measure the consent compliance rate, the system will stimulate 10,000 user sessions where consent is turned on and off; each data collection attempt will be logged and compared to the user's consent state. Any data collected after opt-out will count as a failure with a target of 100% compliance.
 
 To measure the user understanding rate, a study with 300 users from diverse demographics will be conducted. After viewing the consent screen, users will answer:
 
@@ -64,7 +64,7 @@ To measure the developer utility score, 100 developers will answer: “How usefu
 
 ## 3: ETHICAL IMPACTS/ ISSUES (OKR 1)
 
-A key ethical issue for this OKR is unclear or misleading user consent, where users believe data collection has stopped, but it continues. This issue is reflected in the Rodriguez v. Google LLC, where the court noted that “a reasonable user would expect [privacy settings] to control…. data collection”[1]. This shows how ambiguity can lead to privacy violations and loss of trust.
+A key ethical issue for this OKR is unclear or misleading user consent, where users believe data collection has stopped, but it continues. This issue is reflected in the Rodriguez v. Google LLC, where the court noted that “a reasonable user would expect privacy settings to control data collection.” This shows how ambiguity can lead to privacy violations and loss of trust.
 
 One scenario where this could occur in ClearConsent Analytics is if the company simplifies consent screens to increase opt-in rates but removes important details. Users, especially those with lower technical knowledge, may misunderstand what they are agreeing to. Another scenario is pressure from developers or advertisers to collect more data, creating conflict between profit and user privacy.
 
@@ -90,11 +90,11 @@ Regulators: Risks are generally low, but conflict is moderate as they balance in
 
 ## 4: SAFEGUARDS(OKR 1)
 
-To address these ethical risks, ClearConsent Analytics will implement several safeguards focused on transparency and enforcement. First, the system will follow a privacy by design approach, ensuring that data is only collected after explicit user consent and never opt-out. This presents the mismatch between user expectation and actual data collection seen in the Google case [1], [2].
+To address these ethical risks, ClearConsent Analytics will implement several safeguards focused on transparency and enforcement. First, the system will follow a privacy by design approach, ensuring that data is only collected after explicit user consent and never opt-out. This presents the mismatch between user expectation and actual data collection seen in the Google case.
 
 Second, all consent interfaces will use simple, clear language so users of all backgrounds can understand what data is being collected. This is especially important for users with lower technical literacy. Third, the company will conduct regular third-party audits to verify that its system follows its stated privacy practices.
 
-Additionally, ClearConsent Analytics will provide users with full control over their data, including the ability to view, download, and delete it at any time. The company will also publish transparency reports to build trust and accountability. Finally, employees will be trained to prioritize ethical decision-making so that business pressure does not override user privacy. 
+Additionally, ClearConsent Analytics will provide users with full control over their data, including the ability to view, download, and delete it at any time. The company will also publish transparency reports to build trust and accountability. Finally, employees will be trained to prioritize ethical decision-making so that business pressure does not override user privacy.
 
 These safeguards ensure that user consent is meaningful and enforced, reducing the risk of ethical and legal issues.
 
@@ -118,7 +118,7 @@ Metric 3. Privacy Compliance Violation Count, tracked through quarterly independ
 
 ## 3: ETHICAL IMPACT(S)/ISSUES(S) (OKR 2)
 
-The central ethical risk is that ClearConsent compromises consent adoption targets. This might lead the company to the same legal battle as Rodriguez v. Google LLC, where Google was "intentionally vague" because the truth "could sound alarming to users" [1]. For example, a developer could shrink or use UX tricks to hide the opt-out button on consent screens.
+The central ethical risk is that ClearConsent compromises consent adoption targets. This might lead the company to the same legal battle as Rodriguez v. Google LLC, where Google was "intentionally vague" because the truth "could sound alarming to users." For example, a developer could shrink or use UX tricks to hide the opt-out button on consent screens.
 
 ## Expected Ethical Impact Risk Table
 
