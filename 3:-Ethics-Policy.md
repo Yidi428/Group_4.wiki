@@ -30,6 +30,9 @@ The consent system must be comprehensible for people with different levels of ag
 ## 3.B. Board
 
 The first person I would want on the ethics board is Alessandro Acquisti. He is a professor of information technology and public policy at Carnegie Mellon University's Heinz College, and his research focuses on privacy, personal data, and behavioral economics. He would be a strong choice because our company works directly with user consent, and his experience shows why people do not always make fully informed choices.
+
 The second person I would want on the ethics board is Woodrow Hartzog. He is a law professor at Boston University and works in privacy law, technology law, and data protection. He writes about privacy design and digital tools that can manipulate people. He should be chosen because Clear Consent Analytics must avoid tricking users with deceptive designs, confusing settings, or hidden choices. His role would be to check whether the consent system is fair.
+
 The third person I would want on the ethics board is Jennifer King. She is a privacy and data policy expert at Stanford, and her work focuses on information privacy, privacy expectations, notice and consent, and deceptive design. She would be important because our company must make consent understandable for ordinary users. Her knowledge would help Clear Consent Analytics test whether users can understand privacy screens and know their rights.
+
 All three board members have experience in the technology sector related to privacy, data, and user protection. At least two of them are connected to ethics in consent and privacy. Therefore, this ethics board would help the company stay accountable.
