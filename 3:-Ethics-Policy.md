@@ -6,7 +6,7 @@
 
 Ethics policy for Clear Consent Analytics focuses on user protection and ensuring honesty of data collection and use by companies. The core items of our corporate ethics should be linked to the company's mission since our business involves user consent and data privacy.
 
-Clear Consent Analytics will not collect user data without his/her explicit consent. The user must be aware of his/her rights and duties in relation to providing or withholding consent. Consent must not be implied via Terms & Conditions or settings pages; rather, it must be straightforward and transparent. Users must not be coerced or deceived.
+Clear Consent Analytics will not collect user data without his/her explicit consent. The user must be aware of his/her rights and duties in relation to providing or withholding consent. Consent must not be implied via Terms & Conditions or settings pages. Rather, it must be straightforward and transparent. Users must not be coerced or deceived.
 
 ## User Privacy and Data Protection
 
