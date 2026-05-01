@@ -10,7 +10,7 @@ Clear Consent Analytics will not collect user data without his/her explicit cons
 
 ## User Privacy and Data Protection
 
-The company must secure personal data and refrain from gathering additional data for future use. Clear Consent Analytics must not store extra data, which is not required for the consent process. The item links to known experts like Alessandro Acquisti, who studies privacy and disclosure behavior [1]. Our company must treat privacy as one key component of consent.
+The company must secure personal data and refrain from gathering additional data for future use. Clear Consent Analytics must not store extra data, which is not required for the consent process. The item links to known experts like Alessandro Acquisti, who studies privacy and disclosure behavior. Our company must treat privacy as one key component of consent.
 
 ## No Tricking Users
 
