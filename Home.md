@@ -6,5 +6,3 @@ We value your privacy the same way we value gold.
 * Matthew Cedano
 * Nathaly Lazcano
 * Jaide Louie Abano
-
-## Links
