@@ -144,51 +144,67 @@ Safeguard 2. Automated Opt Out Verification System. Real-time monitoring verifie
 
 Safeguard 3. The Ethics Advisory Board meets quarterly, including external members ethics professor, and Electronic Frontier Foundation (EFF) privacy advocates.
 
+## 1: ONE OBJECTIVE AND KEY RESULT (OKR 3)
+
+## Objective
+
+Develop a privacy-first analytics system that delivers high-quality, actionable data to developers while maintaining strong user trust and confidence.
+
+## Key Result
+
+Within the first product cycle, achieve at least an 80% developer satisfaction rate with data usefulness, while maintaining a user trust rating of 85% or higher and zero confirmed cases of unauthorized data collection.
+
+This OKR focuses on solving a key challenge in modern tech: companies want detailed analytics, but users want privacy and control. Many existing platforms prioritize data collection at the expense of user trust, which has led to legal disputes such as Rodriguez v. Google LLC, where users believed tracking had been disabled when it had not. ClearConsent Analytics aims to avoid this issue by ensuring that data collection remains both ethical and transparent while still being useful.
+
+The primary stakeholders include end users, developers, the company itself, and regulators. End users are most impacted because their personal data and trust are at stake. Developers rely on accurate and useful analytics to improve their applications, but they also benefit from using a system that reduces legal and ethical risks. ClearConsent Analytics depends on maintaining credibility in order to grow, while regulators oversee whether the system follows privacy laws and ethical standards.
+
+The target customers are small to mid-sized app developers and software teams. Their users come from diverse backgrounds, including different levels of income, education, and technical experience. Because of this, the system must provide meaningful data insights to developers without relying on invasive or confusing data collection practices.
+
 ## 2: METRIC(S) WITH EXPERIMENTATION (OKR 3)
 
 To evaluate whether this balance between data quality and user trust is successful, ClearConsent Analytics will use the following metrics:
 
-### Metric 1: Developer Data Utility Score
+## Metric 1: Developer Data Utility Score
 
 This metric measures how useful and actionable developers find the analytics provided.
 
-**Experiment**
+## Experiment
 
 A group of 100 developers will use the platform over a 60-day period. Afterward, they will rate the system on a scale from 1–10 based on:
 
-- How useful the data is for decision-making
+- How useful is the data for decision-making
 - Whether the data provides meaningful insights
 - Whether privacy restrictions limit effectiveness
 
-**Success Target**
+## Success Target
 
 At least 80% of developers should report an average score of 8 or higher.
 
-### Metric 2: User Trust Rating
+## Metric 2: User Trust Rating
 
 This metric evaluates whether users feel comfortable with and confident in how their data is handled.
 
-**Experiment**
+## Experiment
 
 500 users across multiple apps will complete a survey after interacting with the consent system. They will rate statements such as:
 
-* I trust this app to respect my data choices
-* I feel in control of my personal information
-* I understand how my data is being used
+- I trust this app to respect my data choices
+- I feel in control of my personal information
+- I understand how my data is being used
 
-**Success Target**
+## Success Target
 
 At least 85% of users should report an average score of 4 or higher on a 5-point scale.
 
-### Metric 3: Unauthorized Data Collection Incidents
+## Metric 3: Unauthorized Data Collection Incidents
 
 This metric tracks whether any data is collected without valid user consent.
 
-**Experiment**
+## Experiment
 
 The system will simulate and monitor thousands of user sessions, comparing consent status with actual data collection logs. Independent audits will also be conducted quarterly.
 
-**Success Target**
+## Success Target
 
 Zero instances of data being collected after a user has opted out.
 
@@ -196,38 +212,36 @@ These metrics ensure that success is not defined by how much data is collected, 
 
 ## 3: ETHICAL IMPACT(S)/ISSUE(S) (OKR 3)
 
-The central ethical risk is that ClearConsent Analytics prioritizes data quality and usefulness over maintaining genuine user trust. In trying to provide developers with more detailed and valuable analytics, the company may gradually increase the scope of data collection in ways that users do not fully understand.
+The central ethical risk is that ClearConsent Analytics prioritizes data quality and usefulness over maintaining genuine user trust. In trying to provide developers with more detailed and valuable analytics, the company may gradually increase the scope of data collection in ways that users do not fully understand. This could recreate issues similar to Rodriguez v. Google LLC, where users believed tracking had been disabled while certain data collection still continued. For example, the system could introduce more advanced tracking features that improve analytics performance but are not clearly explained to users, leading to consent that is technically given but not fully informed.
 
-This could recreate issues similar to *Rodriguez v. Google LLC*, where users believed tracking had been disabled while certain data collection still continued. For example, the system could introduce more advanced tracking features that improve analytics performance but are not clearly explained to users, leading to consent that is technically given but not fully informed.
-
-### Expected Ethical Impact Risk Table
+## Expected Ethical Impact Risk Table
 
 | Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest | Violation of Rights |
 |---|---|---|---|---|
-| End Users | Low | High | Mid | High |
-| App Developers | Mid | Low | High | Mid |
-| ClearConsent | High | Mid | High | Mid |
-| Regulators | Low | Low | Mid | Low |
-| Advertisers | Mid | Low | High | Low |
+| End Users | low | high | mid | high |
+| App Developers | mid | low | high | mid |
+| ClearConsent | high | mid | high | mid |
+| Regulators | low | low | mid | low |
+| Advertisers | mid | low | high | low |
 
-### Analysis of Ethical Impact Risk
+## Analysis of Ethical Impact Risk:
 
-**End Users:** Financial risk is low, but privacy and rights risks are high because increased data collection may lead to sharing more information than intended. Conflict is moderate between app use and privacy.
+End Users: Financial risk is low, but privacy and rights risks are high because increased data collection may lead to sharing more information than intended. Conflict is moderate between app use and privacy.
 
-**App Developers:** Financial risk is moderate due to limited data access. Privacy risk is low. Conflict is high because they want more data while needing to respect user consent.
+App Developers: Financial risk is moderate due to limited data access. Privacy risk is low. Conflict is high because they want more data while needing to respect user consent.
 
-**ClearConsent:** Financial risk is high due to potential legal and reputation damage. Privacy risk is moderate. Conflict is high between business growth and ethical responsibility.
+ClearConsent: Financial risk is high due to potential legal and reputation damage. Privacy risk is moderate. Conflict is high between business growth and ethical responsibility.
 
-**Regulators:** Risks are low overall, but conflict is moderate as they balance innovation with enforcing privacy laws.
+Regulators: Risks are low overall, but conflict is moderate as they balance innovation with enforcing privacy laws.
 
-**Advertisers:** Financial risk is moderate due to reduced targeting ability. Privacy risk is low. Conflict is high since they rely on more data for effectiveness.
+Advertisers: Financial risk is moderate due to reduced targeting ability. Privacy risk is low. Conflict is high since they rely on more data for effectiveness.
 
 ## 4: ETHICAL SAFEGUARDS (OKR 3)
 
 To manage these risks, ClearConsent Analytics will implement several safeguards to ensure that data quality does not come at the expense of user trust.
 
-First, the company will adopt a **data minimization policy**. Only the data necessary to provide meaningful analytics will be collected. This prevents unnecessary or excessive data gathering while still allowing developers to gain useful insights. The effectiveness of this safeguard can be measured by comparing data utility scores with reduced data collection levels.
+First, the company will adopt a data minimization policy. Only the data necessary to provide meaningful analytics will be collected. This prevents unnecessary or excessive data gathering while still allowing developers to gain useful insights. The effectiveness of this safeguard can be measured by comparing data utility scores with reduced data collection levels.
 
-Second, ClearConsent Analytics will enforce **strict consent validation systems**. All data collection will be tied directly to user consent status, with real-time monitoring to prevent unauthorized tracking. Any violations will be automatically flagged and reviewed. This ensures that no data is collected outside of what the user has agreed to.
+Second, ClearConsent Analytics will enforce strict consent validation systems. All data collection will be tied directly to user consent status, with real-time monitoring to prevent unauthorized tracking. Any violations will be automatically flagged and reviewed. This ensures that no data is collected outside of what the user has agreed to.
 
-Third, the company will maintain **transparency and user access tools**. Users will be able to view, manage, and delete their data at any time. Providing visibility into how data is used reinforces trust and accountability.
+Third, the company will maintain transparency and user access tools. Users will be able to view, manage, and delete their data at any time. Providing visibility into how data is used reinforces trust and accountability.
