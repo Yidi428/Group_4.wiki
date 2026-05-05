@@ -1,6 +1,6 @@
 ## ClearConsent Analytics
 
-We value your privacy the same way we value gold.
+Privacy is a right.
 
 ## Group 4 Members
 * Matthew Cedano
